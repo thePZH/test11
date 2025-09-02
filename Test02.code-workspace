@@ -1,0 +1,879 @@
+{
+	"folders": [
+		{
+			"name": "Test02",
+			"path": "."
+		},
+		{
+			"name": "UE5",
+			"path": "/mnt/ssd1t/UnrealEngine5_carla"
+		}
+	],
+	"settings": {
+		"typescript.tsc.autoDetect": "off",
+		"npm.autoDetect": "off",
+		"terminal.integrated.env.linux": {
+			"PATH": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64:${env:PATH}",
+			"DOTNET_ROOT": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64",
+			"DOTNET_HOST_PATH": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64/dotnet",
+			"DOTNET_MULTILEVEL_LOOKUP": "0",
+			"DOTNET_ROLL_FORWARD": "LatestMajor"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"ms-vscode.cpptools",
+			"ms-dotnettools.csharp"
+		]
+	},
+	"tasks": {
+		"version": "2.0.0",
+		"tasks": [
+			{
+				"label": "Test02 Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Test",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Test",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 Linux Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Test",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Shipping",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Shipping",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 Linux Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 Linux Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"Linux",
+					"Shipping",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 LinuxArm64 Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 LinuxArm64 DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 LinuxArm64 Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Test Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Test",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Test Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Test",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 LinuxArm64 Test Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Test Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Test",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Shipping Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Shipping",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Shipping Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Shipping",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02 LinuxArm64 Shipping Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02 LinuxArm64 Shipping Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02",
+					"LinuxArm64",
+					"Shipping",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux Debug Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux Debug Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02Editor Linux Debug Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux Debug Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"Debug",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux DebugGame Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux DebugGame Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02Editor Linux DebugGame Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux DebugGame Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"DebugGame",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux Development Build",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux Development Rebuild",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex"
+				],
+				"problemMatcher": "$msCompile",
+				"dependsOn": [
+					"Test02Editor Linux Development Clean"
+				],
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			},
+			{
+				"label": "Test02Editor Linux Development Clean",
+				"group": "build",
+				"command": "Engine/Build/BatchFiles/Linux/Build.sh",
+				"args": [
+					"Test02Editor",
+					"Linux",
+					"Development",
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-waitmutex",
+					"-clean"
+				],
+				"problemMatcher": "$msCompile",
+				"type": "shell",
+				"options": {
+					"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+				}
+			}
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "Launch Test02 (Debug)",
+				"request": "launch",
+				"program": "/mnt/ssd1t/UEProjectTest/Test02/Binaries/Linux/Test02-Linux-Debug",
+				"preLaunchTask": "Test02 Linux Debug Build",
+				"args": [
+				],
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Test02 (DebugGame)",
+				"request": "launch",
+				"program": "/mnt/ssd1t/UEProjectTest/Test02/Binaries/Linux/Test02-Linux-DebugGame",
+				"preLaunchTask": "Test02 Linux DebugGame Build",
+				"args": [
+				],
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Test02 (Development)",
+				"request": "launch",
+				"program": "/mnt/ssd1t/UEProjectTest/Test02/Binaries/Linux/Test02",
+				"preLaunchTask": "Test02 Linux Development Build",
+				"args": [
+				],
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Test02 (Test)",
+				"request": "launch",
+				"program": "/mnt/ssd1t/UEProjectTest/Test02/Binaries/Linux/Test02-Linux-Test",
+				"preLaunchTask": "Test02 Linux Test Build",
+				"args": [
+				],
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Test02 (Shipping)",
+				"request": "launch",
+				"program": "/mnt/ssd1t/UEProjectTest/Test02/Binaries/Linux/Test02-Linux-Shipping",
+				"preLaunchTask": "Test02 Linux Shipping Build",
+				"args": [
+				],
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Test02Editor (Debug)",
+				"request": "launch",
+				"program": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/Linux/UnrealEditor-Linux-Debug",
+				"preLaunchTask": "Test02Editor Linux Debug Build",
+				"args": [
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject"
+				],
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Test02Editor (DebugGame)",
+				"request": "launch",
+				"program": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/Linux/UnrealEditor-Linux-DebugGame",
+				"preLaunchTask": "Test02Editor Linux DebugGame Build",
+				"args": [
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject"
+				],
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Launch Test02Editor (Development)",
+				"request": "launch",
+				"program": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/Linux/UnrealEditor",
+				"preLaunchTask": "Test02Editor Linux Development Build",
+				"args": [
+					"/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject"
+				],
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla",
+				"type": "cppdbg",
+				"visualizerFile": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/VisualStudioDebugging/Unreal.natvis",
+				"showDisplayString": true
+			},
+			{
+				"name": "Generate Project Files",
+				"type": "coreclr",
+				"request": "launch",
+				"preLaunchTask": "UnrealBuildTool Linux Development Build",
+				"program": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Build/BatchFiles/RunUBT.bat",
+				"args": [
+					"-projectfiles",
+					"-vscode",
+					"-project=/mnt/ssd1t/UEProjectTest/Test02/Test02.uproject",
+					"-game",
+					"-engine",
+					"-dotnet"
+				],
+				"env": {
+					"PATH": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64:${env:PATH}",
+					"DOTNET_ROOT": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64",
+					"DOTNET_HOST_PATH": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Binaries/ThirdParty/DotNet/8.0.300/linux-x64/dotnet",
+					"DOTNET_MULTILEVEL_LOOKUP": "0",
+					"DOTNET_ROLL_FORWARD": "LatestMajor"
+				},
+				"console": "internalConsole",
+				"internalConsoleOptions": "openOnSessionStart",
+				"stopAtEntry": false,
+				"cwd": "/mnt/ssd1t/UnrealEngine5_carla"
+			}
+		]
+	}
+}

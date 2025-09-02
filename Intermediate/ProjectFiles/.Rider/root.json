@@ -1,0 +1,184 @@
+{
+	"ConfigurationsAndPlatforms": [
+		{
+			"Configuration": "Debug",
+			"Platform": "Linux",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "Debug",
+			"Platform": "LinuxArm64",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "Debug",
+			"Platform": "Linux",
+			"Target": "Editor"
+		},
+		{
+			"Configuration": "Debug",
+			"Platform": "LinuxArm64",
+			"Target": "Editor"
+		},
+		{
+			"Configuration": "Debug",
+			"Platform": "Linux",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "Debug",
+			"Platform": "LinuxArm64",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "DebugGame",
+			"Platform": "Linux",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "DebugGame",
+			"Platform": "LinuxArm64",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "DebugGame",
+			"Platform": "Linux",
+			"Target": "Editor"
+		},
+		{
+			"Configuration": "DebugGame",
+			"Platform": "LinuxArm64",
+			"Target": "Editor"
+		},
+		{
+			"Configuration": "DebugGame",
+			"Platform": "Linux",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "DebugGame",
+			"Platform": "LinuxArm64",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "DebugGame",
+			"Platform": "Linux",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "DebugGame",
+			"Platform": "LinuxArm64",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "Debug",
+			"Platform": "Linux",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "Debug",
+			"Platform": "LinuxArm64",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "Development",
+			"Platform": "Linux",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "Development",
+			"Platform": "LinuxArm64",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "Development",
+			"Platform": "Linux",
+			"Target": "Editor"
+		},
+		{
+			"Configuration": "Development",
+			"Platform": "LinuxArm64",
+			"Target": "Editor"
+		},
+		{
+			"Configuration": "Development",
+			"Platform": "Linux",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "Development",
+			"Platform": "LinuxArm64",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "Development",
+			"Platform": "Linux",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "Development",
+			"Platform": "LinuxArm64",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "Shipping",
+			"Platform": "Linux",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "Shipping",
+			"Platform": "LinuxArm64",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "Shipping",
+			"Platform": "Linux",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "Shipping",
+			"Platform": "LinuxArm64",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "Shipping",
+			"Platform": "Linux",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "Shipping",
+			"Platform": "LinuxArm64",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "Test",
+			"Platform": "Linux",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "Test",
+			"Platform": "LinuxArm64",
+			"Target": "Client"
+		},
+		{
+			"Configuration": "Test",
+			"Platform": "Linux",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "Test",
+			"Platform": "LinuxArm64",
+			"Target": "Server"
+		},
+		{
+			"Configuration": "Test",
+			"Platform": "Linux",
+			"Target": "Program"
+		},
+		{
+			"Configuration": "Test",
+			"Platform": "LinuxArm64",
+			"Target": "Program"
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"/mnt/ssd1t/UEProjectTest/Test02/Source/Test02/Test02.Build.cs",
+		"/mnt/ssd1t/UEProjectTest/Test02/Source/Test02.Target.cs",
+		"/mnt/ssd1t/UEProjectTest/Test02/Source/Test02Editor.Target.cs"
+	],
+	"EngineVersion": "5.5.0"
+}

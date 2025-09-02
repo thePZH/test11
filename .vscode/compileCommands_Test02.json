@@ -1,0 +1,42 @@
+[
+	{
+		"file": "/mnt/ssd1t/UEProjectTest/Test02/Source/Test02/Test02.Build.cs",
+		"arguments": [
+			"/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v23_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/ssd1t/UEProjectTest/Test02/.vscode/compileCommands_Test02/Test02.1.rsp"
+		],
+		"directory": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Source"
+	},
+	{
+		"file": "/mnt/ssd1t/UEProjectTest/Test02/Source/Test02/Test02.cpp",
+		"arguments": [
+			"/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v23_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/ssd1t/UEProjectTest/Test02/.vscode/compileCommands_Test02/Test02.1.rsp"
+		],
+		"directory": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Source"
+	},
+	{
+		"file": "/mnt/ssd1t/UEProjectTest/Test02/Source/Test02/Test02.h",
+		"arguments": [
+			"/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v23_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/ssd1t/UEProjectTest/Test02/.vscode/compileCommands_Test02/Test02.1.rsp"
+		],
+		"directory": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Source"
+	},
+	{
+		"file": "/mnt/ssd1t/UEProjectTest/Test02/Source/Test02/TestViewport.cpp",
+		"arguments": [
+			"/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v23_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/ssd1t/UEProjectTest/Test02/.vscode/compileCommands_Test02/Test02.1.rsp"
+		],
+		"directory": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Source"
+	},
+	{
+		"file": "/mnt/ssd1t/UEProjectTest/Test02/Source/Test02/TestViewport.h",
+		"arguments": [
+			"/mnt/ssd1t/UnrealEngine5_carla/Engine/Extras/ThirdPartyNotUE/SDKs/HostLinux/Linux_x64/v23_clang-18.1.0-rockylinux8/x86_64-unknown-linux-gnu/bin/clang++",
+			"@/mnt/ssd1t/UEProjectTest/Test02/.vscode/compileCommands_Test02/Test02.1.rsp"
+		],
+		"directory": "/mnt/ssd1t/UnrealEngine5_carla/Engine/Source"
+	}
+]
